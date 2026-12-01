@@ -79,6 +79,7 @@ const devraj = {
 I'm passionate about building accessible, responsive, and engaging digital experiences. I enjoy combining frontend development with creative problem-solving, digital marketing, and initiatives that create meaningful social impact.
 
 - 🎓 **Studying:** B.E. Software Engineering at Mehran University of Engineering & Technology (MUET) SZAB Campus, Khairpur — 2023–2027.
+- 💼 **Currently:** Final-year student (graduating May 2027), open to remote frontend internships and freelance work worldwide.
 - 🔭 **Building:** React applications and exploring AI-powered projects.
 - 🌱 **Learning:** Advanced React patterns, cloud technologies, and AI tools.
 - 🤝 **Collaborating:** Open-source, frontend, and community-focused projects.
@@ -162,6 +163,7 @@ I'm passionate about building accessible, responsive, and engaging digital exper
 | Project | Highlights | Technology |
 |---|---|---|
 | [🎯 JobTrail](https://github.com/devrajraisal/job-application-tracker) | Authentication, private user data, search, application tracking, statistics | React, Express, SQLite, JWT |
+| [🛒 ShopNest Pro](https://devrajraisal.dev) | Full-stack e-commerce app with cart, orders and admin flows, covered by 61 automated tests | Node.js, Express, SQLite |
 | [📣 CampaignHQ](https://github.com/devrajraisal/campaignhq) | Full-stack campaign platform: team workspaces, CSV metric import, KPI and insights engines | React, Express, SQLite, JWT |
 | [🛍️ ShopEase](https://github.com/devrajraisal/react-ecommerce-platform) | Product catalog, product pages, shopping cart, wishlist<br>[Live demo](https://devrajraisal.github.io/react-ecommerce-platform/) | React, Redux Toolkit, React Router |
 | [📋 TaskFlow](https://github.com/devrajraisal/kanban-task-manager) | Drag-and-drop tasks, priorities, deadlines, saved state<br>[Live demo](https://devrajraisal.github.io/kanban-task-manager/) | React, Context API, useReducer |
