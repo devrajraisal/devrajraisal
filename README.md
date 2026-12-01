@@ -80,9 +80,10 @@ I'm passionate about building accessible, responsive, and engaging digital exper
 
 - 🎓 **Studying:** B.E. Software Engineering at Mehran University of Engineering & Technology (MUET) SZAB Campus, Khairpur — 2023–2027.
 - 💼 **Currently:** Final-year student (graduating May 2027), open to remote frontend internships and freelance work worldwide.
-- 🔭 **Building:** React applications and exploring AI-powered projects.
+- 🔭 **Building:** React applications, a CRM product at Orbixedge (my software company), and AI-powered projects.
 - 🌱 **Learning:** Advanced React patterns, cloud technologies, and AI tools.
 - 🤝 **Collaborating:** Open-source, frontend, and community-focused projects.
+- 🌍 **Open Source:** Preparing contributions toward Google Summer of Code 2027 and LFX Mentorship, starting with React and JavaScript projects.
 - 🧠 **Exploring:** DevOps, cloud infrastructure, and scalable applications.
 - 💬 **Discuss with me:** React.js, Redux Toolkit, Firebase, SEO, Meta Ads, and lead generation.
 - ⚡ **My mindset:** Learn continuously, build thoughtfully, and make technology useful.
@@ -157,6 +158,12 @@ I'm passionate about building accessible, responsive, and engaging digital exper
 <a href="https://github.com/devrajraisal/weather-dashboard-react">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=devrajraisal&repo=weather-dashboard-react&theme=tokyonight&hide_border=true" alt="WeatherNow project card"/>
 </a>
+<a href="https://github.com/devrajraisal/campaignhq">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=devrajraisal&repo=campaignhq&theme=tokyonight&hide_border=true" alt="CampaignHQ project card"/>
+</a>
+<a href="https://github.com/devrajraisal/adlens">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=devrajraisal&repo=adlens&theme=tokyonight&hide_border=true" alt="AdLens project card"/>
+</a>
 
 </div>
 
@@ -172,6 +179,18 @@ I'm passionate about building accessible, responsive, and engaging digital exper
 | [📈 AdLens](https://github.com/devrajraisal/adlens) | Private, in-browser dashboard that turns an ad campaign CSV into KPIs, insights, and charts | React, TypeScript, Vite |
 | [🧮 AdMath](https://github.com/devrajraisal/admath) | Ad scenario calculator: CTR, CPC, CPM, CPA, ROAS, ROI<br>[Live demo](https://devrajraisal.github.io/admath/) | React, TypeScript, Vite |
 | [📊 Campaign Analyzer](https://github.com/devrajraisal/campaign-analyzer) | Command line tool that turns ad CSV exports into KPIs, insights, and an HTML report | Python, pandas, matplotlib |
+| [📸 Instagram Growth Case Study](https://github.com/devrajraisal/instagram-growth-case-study) | Single-page Instagram campaign analytics dashboard with SVG charts | HTML, CSS, JavaScript |
+| [🎓 CampusLabs Pro](https://github.com/devrajraisal/CampusLabs-Pro) | Single-page showcase of campus lab work | HTML, CSS, JavaScript |
+| [👟 Responsive Shoe Store](https://github.com/devrajraisal/responsive-shoe-store) | Responsive Nike-style shoe store and car rental landing pages | HTML, CSS, JavaScript |
+
+<details>
+<summary><b>🎮 Mini projects & experiments</b></summary>
+
+- [🎵 Spotify Clone](https://github.com/devrajraisal/Spotify-Clone) — Spotify interface clone built with HTML and CSS.
+- [🧠 Simon Game](https://github.com/devrajraisal/Simon-Game) — the classic Simon memory game, playable in the browser.
+- [🫧 Bubble Game](https://github.com/devrajraisal/Bubble-Game) — a small browser bubble game built with CSS and JavaScript.
+
+</details>
 
 <div align="center">
 
