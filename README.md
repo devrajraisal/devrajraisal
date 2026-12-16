@@ -27,14 +27,14 @@
 
 ---
 
-Final-year **B.E. Software Engineering** student at MUET SZAB Campus Khairpur (graduating May 2027), building full-stack web products with React, TypeScript and Node.js. I build **Orbixedge CRM**, a live customer and order manager for small shops that run on credit, and I film the build on my YouTube channel, **Raisal Builds**.
+Final-year **B.E. Software Engineering** student at MUET SZAB Campus Khairpur (graduating May 2027), building full-stack web products with React, TypeScript and Node.js. I build **Orbixedge CRM**, a live customer and order manager for small shops that run on credit. I write build-in-public articles on Hashnode (devrajbuilds.hashnode.dev) and DEV (dev.to/devrajraisal).
 
 **Open to remote paid internships and junior frontend or full-stack roles (Pakistan based, working worldwide).**
 
 - Portfolio: https://devrajraisal.dev
 - LinkedIn: https://www.linkedin.com/in/devraj-raisal-208b53288
 - Email: raisalengr2developer@gmail.com
-- YouTube: https://www.youtube.com/@RaisalBuildsYT
+- Articles: I write build-in-public articles on Hashnode (devrajbuilds.hashnode.dev) and DEV (dev.to/devrajraisal).
 
 ---
 
@@ -49,8 +49,8 @@ An AI-assisted bookkeeping helper for shopkeepers: it reads the day's khata entr
 **Final year project**
 A configurable synthetic ultra-low-field brain MRI dataset generator, built with my Group 10 team at MUET under Engr. Naveed Ahmed Shaikh. The goal: training data for low-cost MRI research where real scans are scarce.
 
-**Raisal Builds**
-I build products in public on YouTube: real app footage, plain explanations, one lesson per video. https://www.youtube.com/@RaisalBuildsYT
+**Build-in-public articles**
+I write build-in-public articles on Hashnode (devrajbuilds.hashnode.dev) and DEV (dev.to/devrajraisal).
 
 ---
 
