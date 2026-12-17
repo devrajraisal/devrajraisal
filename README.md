@@ -106,6 +106,11 @@ I write build-in-public articles on Hashnode (devrajbuilds.hashnode.dev) and DEV
 
 ---
 
+## DevCard
+<a href="https://daily.dev/devrajraisal"><img src="https://api.daily.dev/devcards/v2/tW6QG7krKnb7w4pOtgRAI.png?r=ijf" width="356" alt="Devraj Raisal's Dev Card"/></a>
+
+---
+
 ## Connect
 
 I reply fast. For roles, projects, or a conversation about building for small businesses: raisalengr2developer@gmail.com or [LinkedIn](https://www.linkedin.com/in/devraj-raisal-208b53288).
