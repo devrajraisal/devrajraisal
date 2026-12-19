@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071126,100:40BAEE&height=230&section=header&text=Devraj%20Raisal&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frontend%20and%20Full-Stack%20Developer&descSize=21&descAlignY=56" alt="Devraj Raisal banner" width="100%"/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=40BAEE&center=true&vCenter=true&width=720&lines=Building+software+for+small+shops;React+%C2%B7+TypeScript+%C2%B7+Node.js;AI+bookkeeping+%C2%B7+Voice-first+tools;Open+source+%C2%B7+GSoC+2027+in+prep)](https://devrajraisal.dev)
+<img src="https://raw.githubusercontent.com/devrajraisal/devrajraisal/main/assets/hero.svg" alt="Devraj Raisal — I build software for shops that still run on paper" width="100%"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-devrajraisal.dev-0b6e99?style=for-the-badge&logo=vercel&logoColor=white)](https://devrajraisal.dev)
 [![Resume PDF](https://img.shields.io/badge/Resume-PDF-14213d?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/devrajraisal/resume/releases/latest/download/Devraj_Raisal_Resume.pdf)
@@ -26,6 +24,18 @@ Final-year B.E. Software Engineering student at **MUET SZAB Khairpur** (graduati
 | **[JobTrail](https://github.com/devrajraisal/job-application-tracker)** | Full-stack job tracker with secure login, stage pipeline and response-rate stats | React · Express · SQLite · JWT | Code |
 | **[CampaignHQ](https://github.com/devrajraisal/campaignhq)** | Marketing analytics with KPI engine (CTR, CPC, ROAS) and wasted-spend flags | React · Express · SQLite | Code |
 | **[Resume as Code](https://github.com/devrajraisal/resume)** | This profile's resume: one JSON source generates an ATS-safe PDF, web and text versions in CI | LaTeX · GitHub Actions | [Web resume](https://devrajraisal.github.io/resume/) |
+
+## The Ledger
+
+Every build below started as a real entry in someone's paper khata. This is the record of turning them into software.
+
+| Entry | What it replaced | Status |
+|---|---|---|
+| Orbixedge CRM | Paper customer books and forgotten dues | **LIVE** |
+| Khata Agent | End-of-day guesswork on who owes what | **LIVE** |
+| BolKhata | Typing sales into apps busy shopkeepers abandon | **BUILDING** |
+| Resume as Code | Hand-edited PDFs that go stale | **LIVE** |
+| Synthetic ULF MRI Generator | Scarce real scans for training medical models | **RESEARCH** |
 
 ## Currently
 
@@ -88,7 +98,7 @@ Final-year B.E. Software Engineering student at **MUET SZAB Khairpur** (graduati
 
 <div align="center">
 
-Open to remote paid internships and junior roles.
+Open to remote paid internships and junior roles. From Umerkot to the world.
 
 **[raisalengr2developer@gmail.com](mailto:raisalengr2developer@gmail.com)** · Khairpur, Sindh, Pakistan
 
