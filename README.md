@@ -1,8 +1,8 @@
 <div align="center">
 
-# Devraj Raisal
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071126,100:40BAEE&height=230&section=header&text=Devraj%20Raisal&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frontend%20and%20Full-Stack%20Developer&descSize=21&descAlignY=56" alt="Devraj Raisal banner" width="100%"/>
 
-### Frontend & Full-Stack Developer · Building software for small shops and the people who run them
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=40BAEE&center=true&vCenter=true&width=720&lines=Building+software+for+small+shops;React+%C2%B7+TypeScript+%C2%B7+Node.js;AI+bookkeeping+%C2%B7+Voice-first+tools;Open+source+%C2%B7+GSoC+2027+in+prep)](https://devrajraisal.dev)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-devrajraisal.dev-0b6e99?style=for-the-badge&logo=vercel&logoColor=white)](https://devrajraisal.dev)
 [![Resume PDF](https://img.shields.io/badge/Resume-PDF-14213d?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/devrajraisal/resume/releases/latest/download/Devraj_Raisal_Resume.pdf)
@@ -58,6 +58,14 @@ Final-year B.E. Software Engineering student at **MUET SZAB Khairpur** (graduati
 
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=devrajraisal&theme=tokyonight&hide_border=true)
 
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=devrajraisal&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20activity)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devrajraisal/devrajraisal/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devrajraisal/devrajraisal/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/devrajraisal/devrajraisal/output/github-contribution-grid-snake.svg">
+</picture>
+
 </div>
 
 ## Recognition
@@ -75,3 +83,5 @@ Open to remote paid internships and junior roles.
 **[raisalengr2developer@gmail.com](mailto:raisalengr2developer@gmail.com)** · Khairpur, Sindh, Pakistan
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:40BAEE,100:071126&height=130&section=footer" alt="Footer wave" width="100%"/>
