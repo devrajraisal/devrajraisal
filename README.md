@@ -1,23 +1,77 @@
+<div align="center">
+
 # Devraj Raisal
 
-Final-year B.E. Software Engineering student at MUET SZAB Khairpur (graduating May 2027) and Frontend Developer at Orbixedge. I build complete web products with React, TypeScript and Node.js, shaped by a B2B sales background: software for the customer, not only the screenshot.
+### Frontend & Full-Stack Developer · Building software for small shops and the people who run them
 
-**Resume:** [PDF](https://github.com/devrajraisal/resume/releases/latest/download/Devraj_Raisal_Resume.pdf) · [Web version](https://devrajraisal.github.io/resume/) · [Repo](https://github.com/devrajraisal/resume)
-**Portfolio:** [devrajraisal.dev](https://devrajraisal.dev) · **LinkedIn:** [devraj-raisal](https://www.linkedin.com/in/devraj-raisal-208b53288) · **Writing:** [Hashnode](https://devrajbuilds.hashnode.dev) · [DEV](https://dev.to/devrajraisal)
+[![Portfolio](https://img.shields.io/badge/Portfolio-devrajraisal.dev-0b6e99?style=for-the-badge&logo=vercel&logoColor=white)](https://devrajraisal.dev)
+[![Resume PDF](https://img.shields.io/badge/Resume-PDF-14213d?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/devrajraisal/resume/releases/latest/download/Devraj_Raisal_Resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devraj-raisal-208b53288)
+[![Hashnode](https://img.shields.io/badge/Hashnode-Writing-2962ff?style=for-the-badge&logo=hashnode&logoColor=white)](https://devrajbuilds.hashnode.dev)
 
-## Currently building
+Final-year B.E. Software Engineering student at **MUET SZAB Khairpur** (graduating May 2027) and Frontend Developer at **[Orbixedge](https://orbixedge.com)**, a Karachi-based software company building for clients worldwide. A B2B sales background shapes how I build: for the customer, not only the screenshot.
 
-- **BolKhata** — voice-first ledger for credit-based shops (ForgeHacks, Dec 2026)
-- **Orbixedge CRM** — live customer/order/dues manager: https://orbixedge-crm.vercel.app
-- **Khata Agent** — AI-assisted bookkeeping with owner-approved follow-ups: https://khata-agent-demo.vercel.app
-- **Final-year project** — synthetic ultra-low-field brain MRI dataset generator for training medical models without scarce real scans
+</div>
 
-## Open source
+---
 
-Winter of Code Social contributor. Preparing for Google Summer of Code 2027 and Season of KDE 2027. Microsoft Student Ambassadors registered member; Millennium Fellow, Class of 2026.
+## Featured work
+
+| Project | What it does | Stack | Live |
+|---|---|---|---|
+| **[Orbixedge CRM](https://github.com/devrajraisal/orbixedge-crm)** | Customer, order and dues manager for shops that sell on credit, with ranked follow-ups | React · TypeScript · Zustand | [Live demo](https://orbixedge-crm.vercel.app) |
+| **[Khata Agent](https://github.com/devrajraisal/khata-agent)** | AI-assisted bookkeeping: reads daily khata entries, flags dues, drafts follow-ups for owner approval | React · TypeScript | [Live demo](https://khata-agent-demo.vercel.app) |
+| **[BolKhata](https://devpost.com/software/bolkhata-ew0sn2)** | Voice-first ledger: speak a sale in Roman Urdu or English, confirm once, dues tracked *(ForgeHacks, Dec 2026)* | React · TypeScript · AI parsing | Building now |
+| **[Synthetic ULF Brain MRI Generator](https://github.com/devrajraisal/fyp-synthetic-ultralowfield-mri)** | Final-year project: configurable synthetic ultra-low-field MRI datasets for training models without scarce real scans | Medical imaging · U-Net evaluation | [Write-up](https://github.com/devrajraisal/fyp-synthetic-ultralowfield-mri) |
+| **[JobTrail](https://github.com/devrajraisal/job-application-tracker)** | Full-stack job tracker with secure login, stage pipeline and response-rate stats | React · Express · SQLite · JWT | Code |
+| **[CampaignHQ](https://github.com/devrajraisal/campaignhq)** | Marketing analytics with KPI engine (CTR, CPC, ROAS) and wasted-spend flags | React · Express · SQLite | Code |
+| **[Resume as Code](https://github.com/devrajraisal/resume)** | This profile's resume: one JSON source generates an ATS-safe PDF, web and text versions in CI | LaTeX · GitHub Actions | [Web resume](https://devrajraisal.github.io/resume/) |
+
+## Currently
+
+- Building **BolKhata** at ForgeHacks (AI for Social Good track)
+- Contributing through **Winter of Code Social** — first PRs in flight
+- Preparing for **Google Summer of Code 2027** and **Season of KDE 2027**
+- Writing about building real products as a student on [Hashnode](https://devrajbuilds.hashnode.dev) and [DEV](https://dev.to/devrajraisal)
+- Applying to fully-funded master's programmes in software engineering and AI for 2027
 
 ## Stack
 
-React · TypeScript · Tailwind CSS · Node.js · Express · SQLite · Python · SQL · Git · Vercel · Figma
+![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38bdf8?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-f24e1e?style=flat-square&logo=figma&logoColor=white)
 
-Open to remote paid internships and junior roles. Email: raisalengr2developer@gmail.com
+## GitHub activity
+
+<div align="center">
+
+![Devraj's GitHub stats](https://github-readme-stats.vercel.app/api?username=devrajraisal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=devrajraisal&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=devrajraisal&theme=tokyonight&hide_border=true)
+
+</div>
+
+## Recognition
+
+- **Millennium Fellow, Class of 2026** — Millennium Campus Network & UN Academic Impact; digital-literacy project serving 100+ students in rural Sindh
+- **Microsoft Student Ambassadors** — Registered Member
+- **AWS Builder Center** — [@devrajraisal](https://builder.aws.com/community/@devrajraisal)
+
+---
+
+<div align="center">
+
+Open to remote paid internships and junior roles.
+
+**[raisalengr2developer@gmail.com](mailto:raisalengr2developer@gmail.com)** · Khairpur, Sindh, Pakistan
+
+</div>
