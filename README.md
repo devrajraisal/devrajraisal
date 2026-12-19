@@ -58,7 +58,7 @@ Final-year B.E. Software Engineering student at **MUET SZAB Khairpur** (graduati
 
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=devrajraisal&theme=tokyonight&hide_border=true)
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=devrajraisal&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20activity)
+![Profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=devrajraisal&theme=tokyonight)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devrajraisal/devrajraisal/output/github-contribution-grid-snake-dark.svg">
