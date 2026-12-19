@@ -49,6 +49,14 @@ Final-year B.E. Software Engineering student at **MUET SZAB Khairpur** (graduati
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-f24e1e?style=flat-square&logo=figma&logoColor=white)
 
+## Trophies
+
+<div align="center">
+
+  ![GitHub trophies](https://github-profile-trophy.vercel.app/?username=devrajraisal&theme=tokyonight&no-frame=true&column=6&margin-w=8)
+
+  </div>
+  
 ## GitHub activity
 
 <div align="center">
@@ -65,6 +73,7 @@ Final-year B.E. Software Engineering student at **MUET SZAB Khairpur** (graduati
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devrajraisal/devrajraisal/output/github-contribution-grid-snake.svg">
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/devrajraisal/devrajraisal/output/github-contribution-grid-snake.svg">
 </picture>
+![3D contribution graph](https://raw.githubusercontent.com/devrajraisal/devrajraisal/main/profile-3d-contrib/profile-night-rainbow.svg)
 
 </div>
 
