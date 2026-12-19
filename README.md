@@ -6,6 +6,9 @@
 [![Resume PDF](https://img.shields.io/badge/Resume-PDF-14213d?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/devrajraisal/resume/releases/latest/download/Devraj_Raisal_Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devraj-raisal-208b53288)
 [![Hashnode](https://img.shields.io/badge/Hashnode-Writing-2962ff?style=for-the-badge&logo=hashnode&logoColor=white)](https://devrajbuilds.hashnode.dev)
+[![DEV](https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/devrajraisal)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/DevrajRaisal)
+![Profile views](https://komarev.com/ghpvc/?username=devrajraisal&color=40baee&style=flat-square&label=Profile+views)
 
 Final-year B.E. Software Engineering student at **MUET SZAB Khairpur** (graduating May 2027) and Frontend Developer at **[Orbixedge](https://orbixedge.com)**, a Karachi-based software company building for clients worldwide. A B2B sales background shapes how I build: for the customer, not only the screenshot.
 
@@ -24,6 +27,13 @@ Final-year B.E. Software Engineering student at **MUET SZAB Khairpur** (graduati
 | **[JobTrail](https://github.com/devrajraisal/job-application-tracker)** | Full-stack job tracker with secure login, stage pipeline and response-rate stats | React · Express · SQLite · JWT | Code |
 | **[CampaignHQ](https://github.com/devrajraisal/campaignhq)** | Marketing analytics with KPI engine (CTR, CPC, ROAS) and wasted-spend flags | React · Express · SQLite | Code |
 | **[Resume as Code](https://github.com/devrajraisal/resume)** | This profile's resume: one JSON source generates an ATS-safe PDF, web and text versions in CI | LaTeX · GitHub Actions | [Web resume](https://devrajraisal.github.io/resume/) |
+
+<div align="center">
+
+[![Orbixedge CRM](https://github-readme-stats.vercel.app/api/pin/?username=devrajraisal&repo=orbixedge-crm&theme=tokyonight&hide_border=true)](https://github.com/devrajraisal/orbixedge-crm)
+[![Resume as Code](https://github-readme-stats.vercel.app/api/pin/?username=devrajraisal&repo=resume&theme=tokyonight&hide_border=true)](https://github.com/devrajraisal/resume)
+
+</div>
 
 ## The Ledger
 
@@ -47,17 +57,14 @@ Every build below started as a real entry in someone's paper khata. This is the 
 
 ## Stack
 
-![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38bdf8?style=flat-square&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-f24e1e?style=flat-square&logo=figma&logoColor=white)
+![My stack](https://skillicons.dev/icons?i=react,ts,js,tailwind,nodejs,express,sqlite,python,git,vercel,figma&theme=dark)
+
+## Latest writing
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+More on [Hashnode](https://devrajbuilds.hashnode.dev) and [DEV](https://dev.to/devrajraisal).
 
 ## Trophies
 
@@ -101,6 +108,12 @@ Every build below started as a real entry in someone's paper khata. This is the 
 Open to remote paid internships and junior roles. From Umerkot to the world.
 
 **[raisalengr2developer@gmail.com](mailto:raisalengr2developer@gmail.com)** · Khairpur, Sindh, Pakistan
+
+</div>
+
+<div align="center">
+
+![Dev quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 </div>
 
