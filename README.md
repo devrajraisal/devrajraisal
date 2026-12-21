@@ -22,7 +22,7 @@ Final-year B.E. Software Engineering student at **MUET SZAB Khairpur** (graduati
 |---|---|---|---|
 | **[Orbixedge CRM](https://github.com/devrajraisal/orbixedge-crm)** | Customer, order and dues manager for shops that sell on credit, with ranked follow-ups | React · TypeScript · Zustand | [Live demo](https://orbixedge-crm.vercel.app) |
 | **[Khata Agent](https://github.com/devrajraisal/khata-agent)** | AI-assisted bookkeeping: reads daily khata entries, flags dues, drafts follow-ups for owner approval | React · TypeScript | [Live demo](https://khata-agent-demo.vercel.app) |
-| **[BolKhata](https://devpost.com/software/bolkhata-ew0sn2)** | Voice-first ledger: speak a sale in Roman Urdu or English, confirm once, dues tracked *(ForgeHacks, Dec 2026)* | React · TypeScript · AI parsing | Building now |
+| **[BolKhata](https://github.com/devrajraisal/bolkhata)** | Voice-first ledger: speak a sale in Roman Urdu or English, confirm once, dues tracked *(ForgeHacks, Dec 2026)* | React · TypeScript · Web Speech | [Live demo](https://bolkhata-blue.vercel.app) |
 | **[Synthetic ULF Brain MRI Generator](https://github.com/devrajraisal/fyp-synthetic-ultralowfield-mri)** | Final-year project: configurable synthetic ultra-low-field MRI datasets for training models without scarce real scans | Medical imaging · U-Net evaluation | [Write-up](https://github.com/devrajraisal/fyp-synthetic-ultralowfield-mri) |
 | **[JobTrail](https://github.com/devrajraisal/job-application-tracker)** | Full-stack job tracker with secure login, stage pipeline and response-rate stats | React · Express · SQLite · JWT | Code |
 | **[CampaignHQ](https://github.com/devrajraisal/campaignhq)** | Marketing analytics with KPI engine (CTR, CPC, ROAS) and wasted-spend flags | React · Express · SQLite | Code |
@@ -43,17 +43,18 @@ Every build below started as a real entry in someone's paper khata. This is the 
 |---|---|---|
 | Orbixedge CRM | Paper customer books and forgotten dues | **LIVE** |
 | Khata Agent | End-of-day guesswork on who owes what | **LIVE** |
-| BolKhata | Typing sales into apps busy shopkeepers abandon | **BUILDING** |
+| BolKhata | Typing sales into apps busy shopkeepers abandon | **LIVE** |
 | Resume as Code | Hand-edited PDFs that go stale | **LIVE** |
 | Synthetic ULF MRI Generator | Scarce real scans for training medical models | **RESEARCH** |
 
 ## Currently
 
-- Building **BolKhata** at ForgeHacks (AI for Social Good track)
+- **BolKhata** is live at ForgeHacks — voice entry shipped 20 Dec, building until 27 Dec (AI for Social Good track)
 - Contributing through **Winter of Code Social** — first PRs in flight
 - Preparing for **Google Summer of Code 2027** and **Season of KDE 2027**
 - Writing about building real products as a student on [Hashnode](https://devrajbuilds.hashnode.dev) and [DEV](https://dev.to/devrajraisal)
 - Applying to fully-funded master's programmes in software engineering and AI for 2027
+- Learning cloud in public as a Microsoft Student Ambassador (Registered Member) — start where I started: [Azure Fundamentals: Describe cloud concepts](https://learn.microsoft.com/en-gb/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/?wt.mc_id=studentamb_696547)
 
 ## Stack
 
