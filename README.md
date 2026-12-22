@@ -63,6 +63,7 @@ Every build below started as a real entry in someone's paper khata. This is the 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Put Your Portfolio Online Tonight: One HTML File, Free Hosting, No Build Tools](https://devrajbuilds.hashnode.dev/put-your-portfolio-online-tonight-one-html-file-free-hosting-no-build-tools) — Dec 21, 2026
 - [I Turned My Resume Into Code, and Rebuilt My GitHub Profile Around It](https://devrajbuilds.hashnode.dev/i-turned-my-resume-into-code-and-rebuilt-my-github-profile-around-it) — Dec 19, 2026
 - [Modelling Shop Credit Data in DynamoDB: Customers, Orders and Dues from a Real Ledger App](https://devrajbuilds.hashnode.dev/modelling-shop-credit-data-in-dynamodb-customers-orders-and-dues-from-a-real-ledger-app) — Dec 18, 2026
 - [I built a live CRM as a final-year student. Here is what shopkeepers taught me.](https://devrajbuilds.hashnode.dev/i-built-a-live-crm-as-a-final-year-student-here-is-what-shopkeepers-taught-me) — Dec 16, 2026<!-- BLOG-POST-LIST:END -->
