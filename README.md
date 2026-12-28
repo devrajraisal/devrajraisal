@@ -49,8 +49,8 @@ Every build below started as a real entry in someone's paper khata. This is the 
 
 ## Currently
 
-- **BolKhata** is live at ForgeHacks — voice entry shipped 20 Dec, building until 27 Dec (AI for Social Good track)
-- Contributing through **Winter of Code Social** — first PRs in flight
+- **BolKhata** voice-first ledger is live — speak a sale in Roman Urdu or English, confirm once, dues tracked: [bolkhata-blue.vercel.app](https://bolkhata-blue.vercel.app)
+- Accepted contributor in **Winter of Code Social** — preparing my first merged PR (deadline 31 Jan 2027)
 - Preparing for **Google Summer of Code 2027** and **Season of KDE 2027**
 - Writing about building real products as a student on [Hashnode](https://devrajbuilds.hashnode.dev) and [DEV](https://dev.to/devrajraisal)
 - Applying to fully-funded master's programmes in software engineering and AI for 2027
